@@ -761,3 +761,35 @@ button,input,select{font:inherit}
   }
   .hero-banner-copy .hero-proof{justify-content:flex-start}
 }
+
+
+/* Organização em linhas principais e subcategorias do catálogo */
+.catalog-controls .main-category-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.catalog-controls .main-category-tabs .category-tab{min-height:42px;border-radius:12px;background:#f2f8fc;color:#345b75;border-color:#dceaf2}
+.catalog-controls .main-category-tabs .category-tab.active{background:linear-gradient(135deg,#07345b,#087fbd);border-color:#087fbd;color:#fff;box-shadow:0 6px 16px rgba(7,79,125,.14)}
+.catalog-controls .main-category-tabs .category-tab .category-icon{width:17px;height:17px;flex:0 0 auto}
+.catalog-controls .subcategory-panel{padding:13px 14px;border:1px solid #e0edf4;border-radius:14px;background:#f8fbfd}
+.catalog-controls .subcategory-panel[hidden]{display:none!important}
+.catalog-controls .subcategory-heading{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:#607b90;font-size:.67rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase}
+.catalog-controls .subcategory-heading:before{content:"";width:3px;height:13px;border-radius:8px;background:#32b3d2}
+.catalog-controls .sub-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;border:0;background:transparent}
+.catalog-controls .sub-tabs .sub-tab{min-height:35px;padding:7px 10px;font-size:.7rem}
+.catalog-results-count{margin:0 0 12px;color:#698398;font-size:.75rem;font-weight:700}
+@media(max-width:700px){
+  .catalog-controls .main-category-tabs{gap:7px}
+  .catalog-controls .main-category-tabs .category-tab{min-height:39px;padding:8px 10px;font-size:.69rem}
+  .catalog-controls .subcategory-panel{padding:11px;border-radius:12px}
+  .catalog-controls .sub-tabs{display:flex;flex-wrap:wrap;overflow:visible;gap:6px}
+  .catalog-controls .sub-tabs .sub-tab{flex:0 1 auto;min-height:34px;padding:7px 9px;font-size:.67rem}
+}
+
+/* Horários de atendimento visíveis e alinhados ao cartão de endereço */
+.opening-hours-card{display:flex;align-items:center;gap:13px;margin:0 0 22px;padding:15px;border:1px solid #dfebf2;border-radius:12px;background:#fff;max-width:440px;box-shadow:0 5px 15px rgba(8,45,82,.035)}
+.opening-hours-icon{width:39px;height:39px;display:grid;place-items:center;flex:0 0 auto;border-radius:11px;background:#e9f7fd;color:var(--blue);font-size:1.65rem}
+.opening-hours-card b,.opening-hours-card small{display:block}
+.opening-hours-card b{font-size:.82rem;color:var(--navy)}
+.opening-hours-card small{margin-top:4px;font-size:.76rem;line-height:1.55;color:var(--muted)}
+.cart-save-note{margin:10px 0 7px;padding:8px 10px;border-radius:9px;background:#f0f8fc;color:#4f7188;font-size:.72rem;line-height:1.45}
+@media(max-width:700px){
+  .opening-hours-card{margin:0 0 18px;padding:13px}
+}
