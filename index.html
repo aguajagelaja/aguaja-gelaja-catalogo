@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; upgrade-insecure-requests;">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#082d52">
-<meta name="description" content="Compre água e gelo em Bataguassu/MS com a Águajá Gelajá. Consulte opções de água mineral, gelo em cubos e triturado e peça pelo WhatsApp. Entrega a consultar.">
+<meta name="description" content="Distribuidora de água e gelo em Bataguassu/MS. Compre galões, fardos, gelo em cubos e triturado na Águajá Gelajá. Consulte a entrega pelo WhatsApp.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://aguajagelaja.github.io/aguaja-gelaja-catalogo/">
 <meta property="og:locale" content="pt_BR">
@@ -27,6 +27,20 @@
   "description": "Distribuidora de água mineral, água em galões e fardos, gelo em cubos, gelo especial e gelo triturado em Bataguassu, Mato Grosso do Sul. Consulte a equipe sobre pedidos e disponibilidade de entrega.",
   "image": "https://aguajagelaja.github.io/aguaja-gelaja-catalogo/imagens/banner-aguaja-gelaja-3d-2172x724.webp",
   "knowsAbout": ["Venda de água mineral", "Venda de gelo em cubos", "Venda de gelo triturado", "Distribuição de água e gelo"],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:30",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "14:00"
+    }
+  ],
   "telephone": "+55-67-98143-0628",
   "address": {
     "@type": "PostalAddress",
@@ -204,14 +218,19 @@
       <div class="catalog-workspace">
         <div class="catalog-controls">
           <div class="category-navigation">
-            <div class="category-tabs-heading">Escolha uma categoria</div>
-            <div class="tabs" id="tabs" role="group" aria-label="Categorias do catálogo"></div>
+            <div class="category-tabs-heading">Escolha uma linha de produtos</div>
+            <div class="tabs main-category-tabs" id="groupTabs" role="group" aria-label="Linhas principais do catálogo"></div>
+            <div class="subcategory-panel" id="subcategoryPanel" hidden>
+              <div class="subcategory-heading" id="subcategoryHeading">Refinar por tipo de produto</div>
+              <div class="tabs sub-tabs" id="tabs" role="group" aria-label="Tipos de produtos"></div>
+            </div>
           </div>
           <div class="tools">
             <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar produto ou sabor..." aria-label="Buscar produto"></label>
             <label class="sort-wrap"><span class="sr-only">Ordenar produtos</span><select id="sort" aria-label="Ordenar produtos"><option value="default">Ordem padrão</option><option value="price-up">Menor preço</option><option value="price-down">Maior preço</option><option value="name">Nome A–Z</option></select></label>
           </div>
         </div>
+        <p class="catalog-results-count" id="resultsCount" aria-live="polite"></p>
         <div class="grid" id="products" aria-live="polite"></div>
       </div>
       <p class="disclaimer"><b>Informações:</b> preços e disponibilidade sujeitos a confirmação. Taxa de entrega a consultar. Desconto de 5% nas polpas de fruta para pagamentos em dinheiro ou Pix. Desconto na compra de 2 ou mais galões de 20 L: consulte as condições na loja.</p>
@@ -243,6 +262,10 @@
         <div class="address-card">
           <span class="address-pin">⌖</span>
           <span><b>Águajá Gelajá</b><small>R. São José, 210 — Jardim São Francisco<br>Bataguassu/MS</small></span>
+        </div>
+        <div class="opening-hours-card">
+          <span class="opening-hours-icon" aria-hidden="true">◷</span>
+          <span><b>Horário de atendimento</b><small>Segunda a sexta: 08h30 às 18h<br>Sábado: 08h às 14h</small></span>
         </div>
         <a class="button" href="https://maps.app.goo.gl/HNXY2ADto111G3rm7" target="_blank" rel="noopener">Abrir localização no Google Maps <span>↗</span></a>
       </div>
@@ -285,6 +308,7 @@
   <div class="cart-head"><h3>Seu pedido</h3><button class="icon-button" id="closeCart" aria-label="Fechar">✕</button></div>
   <div id="cartLines" class="cart-lines"></div>
   <div class="total"><span>Total estimado</span><span id="total">R$ 0,00</span></div>
+  <p class="cart-save-note">Seu pedido é salvo automaticamente neste dispositivo.</p>
   <p class="cart-contact-hint">Escolha para qual número deseja enviar seu pedido:</p>
   <button class="button cart-send" id="send" data-phone="5567981430628">WhatsApp (67) 98143-0628 ↗</button>
   <button class="button cart-send cart-send-alt" id="sendAlt" data-phone="556735411720">WhatsApp (67) 3541-1720 ↗</button>
